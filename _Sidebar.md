@@ -1,5 +1,5 @@
 ## Projects
 
-- Integrating Payments
+- [[Integrating Payments|integrating-payments]]
 - Typed Python
 - Github Pages
